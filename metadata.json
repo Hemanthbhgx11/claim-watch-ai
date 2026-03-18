@@ -1,0 +1,5 @@
+{
+  "name": "ClaimWatch AI",
+  "description": "Insurance Fraud Detection Platform using Generative AI to analyze claims and historical patterns.",
+  "requestFramePermissions": []
+}
